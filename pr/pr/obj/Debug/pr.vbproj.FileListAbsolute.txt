@@ -1,0 +1,13 @@
+C:\Users\kate\source\repos\pr\pr\bin\Debug\database.accdb
+C:\Users\kate\source\repos\pr\pr\bin\Debug\pr.exe.config
+C:\Users\kate\source\repos\pr\pr\bin\Debug\pr.exe
+C:\Users\kate\source\repos\pr\pr\bin\Debug\pr.pdb
+C:\Users\kate\source\repos\pr\pr\bin\Debug\pr.xml
+C:\Users\kate\source\repos\pr\pr\obj\Debug\pr.vbproj.AssemblyReference.cache
+C:\Users\kate\source\repos\pr\pr\obj\Debug\pr.Form1.resources
+C:\Users\kate\source\repos\pr\pr\obj\Debug\pr.Resources.resources
+C:\Users\kate\source\repos\pr\pr\obj\Debug\pr.vbproj.GenerateResource.cache
+C:\Users\kate\source\repos\pr\pr\obj\Debug\pr.vbproj.CoreCompileInputs.cache
+C:\Users\kate\source\repos\pr\pr\obj\Debug\pr.exe
+C:\Users\kate\source\repos\pr\pr\obj\Debug\pr.xml
+C:\Users\kate\source\repos\pr\pr\obj\Debug\pr.pdb

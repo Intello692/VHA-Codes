@@ -1,0 +1,16 @@
+C:\Users\kate\source\repos\calcu8\calcu8\bin\Debug\net8.0-windows\calcu8.exe
+C:\Users\kate\source\repos\calcu8\calcu8\bin\Debug\net8.0-windows\calcu8.deps.json
+C:\Users\kate\source\repos\calcu8\calcu8\bin\Debug\net8.0-windows\calcu8.runtimeconfig.json
+C:\Users\kate\source\repos\calcu8\calcu8\bin\Debug\net8.0-windows\calcu8.dll
+C:\Users\kate\source\repos\calcu8\calcu8\bin\Debug\net8.0-windows\calcu8.pdb
+C:\Users\kate\source\repos\calcu8\calcu8\obj\Debug\net8.0-windows\calcu8.Form1.resources
+C:\Users\kate\source\repos\calcu8\calcu8\obj\Debug\net8.0-windows\calcu8.vbproj.GenerateResource.cache
+C:\Users\kate\source\repos\calcu8\calcu8\obj\Debug\net8.0-windows\calcu8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kate\source\repos\calcu8\calcu8\obj\Debug\net8.0-windows\calcu8.AssemblyInfoInputs.cache
+C:\Users\kate\source\repos\calcu8\calcu8\obj\Debug\net8.0-windows\calcu8.AssemblyInfo.vb
+C:\Users\kate\source\repos\calcu8\calcu8\obj\Debug\net8.0-windows\calcu8.vbproj.CoreCompileInputs.cache
+C:\Users\kate\source\repos\calcu8\calcu8\obj\Debug\net8.0-windows\calcu8.dll
+C:\Users\kate\source\repos\calcu8\calcu8\obj\Debug\net8.0-windows\refint\calcu8.dll
+C:\Users\kate\source\repos\calcu8\calcu8\obj\Debug\net8.0-windows\calcu8.pdb
+C:\Users\kate\source\repos\calcu8\calcu8\obj\Debug\net8.0-windows\calcu8.genruntimeconfig.cache
+C:\Users\kate\source\repos\calcu8\calcu8\obj\Debug\net8.0-windows\ref\calcu8.dll

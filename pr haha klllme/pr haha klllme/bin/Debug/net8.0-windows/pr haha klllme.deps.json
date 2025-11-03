@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "pr haha klllme/1.0.0": {
+        "runtime": {
+          "pr haha klllme.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "pr haha klllme/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

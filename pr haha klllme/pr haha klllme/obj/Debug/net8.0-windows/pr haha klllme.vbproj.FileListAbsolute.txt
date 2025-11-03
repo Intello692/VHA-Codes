@@ -1,0 +1,17 @@
+C:\Users\kate\source\repos\pr haha klllme\pr haha klllme\bin\Debug\net8.0-windows\pr haha klllme.exe
+C:\Users\kate\source\repos\pr haha klllme\pr haha klllme\bin\Debug\net8.0-windows\pr haha klllme.deps.json
+C:\Users\kate\source\repos\pr haha klllme\pr haha klllme\bin\Debug\net8.0-windows\pr haha klllme.runtimeconfig.json
+C:\Users\kate\source\repos\pr haha klllme\pr haha klllme\bin\Debug\net8.0-windows\pr haha klllme.dll
+C:\Users\kate\source\repos\pr haha klllme\pr haha klllme\bin\Debug\net8.0-windows\pr haha klllme.pdb
+C:\Users\kate\source\repos\pr haha klllme\pr haha klllme\obj\Debug\net8.0-windows\pr_haha_klllme.Form1.resources
+C:\Users\kate\source\repos\pr haha klllme\pr haha klllme\obj\Debug\net8.0-windows\pr_haha_klllme.Resources.resources
+C:\Users\kate\source\repos\pr haha klllme\pr haha klllme\obj\Debug\net8.0-windows\pr haha klllme.vbproj.GenerateResource.cache
+C:\Users\kate\source\repos\pr haha klllme\pr haha klllme\obj\Debug\net8.0-windows\pr haha klllme.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kate\source\repos\pr haha klllme\pr haha klllme\obj\Debug\net8.0-windows\pr haha klllme.AssemblyInfoInputs.cache
+C:\Users\kate\source\repos\pr haha klllme\pr haha klllme\obj\Debug\net8.0-windows\pr haha klllme.AssemblyInfo.vb
+C:\Users\kate\source\repos\pr haha klllme\pr haha klllme\obj\Debug\net8.0-windows\pr haha klllme.vbproj.CoreCompileInputs.cache
+C:\Users\kate\source\repos\pr haha klllme\pr haha klllme\obj\Debug\net8.0-windows\pr haha klllme.dll
+C:\Users\kate\source\repos\pr haha klllme\pr haha klllme\obj\Debug\net8.0-windows\refint\pr haha klllme.dll
+C:\Users\kate\source\repos\pr haha klllme\pr haha klllme\obj\Debug\net8.0-windows\pr haha klllme.pdb
+C:\Users\kate\source\repos\pr haha klllme\pr haha klllme\obj\Debug\net8.0-windows\pr haha klllme.genruntimeconfig.cache
+C:\Users\kate\source\repos\pr haha klllme\pr haha klllme\obj\Debug\net8.0-windows\ref\pr haha klllme.dll

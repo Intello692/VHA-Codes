@@ -1,0 +1,16 @@
+C:\Users\kate\source\repos\4\4\obj\Debug\net8.0-windows\_4.Form1.resources
+C:\Users\kate\source\repos\4\4\obj\Debug\net8.0-windows\4.vbproj.GenerateResource.cache
+C:\Users\kate\source\repos\4\4\obj\Debug\net8.0-windows\4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kate\source\repos\4\4\obj\Debug\net8.0-windows\4.AssemblyInfoInputs.cache
+C:\Users\kate\source\repos\4\4\obj\Debug\net8.0-windows\4.AssemblyInfo.vb
+C:\Users\kate\source\repos\4\4\obj\Debug\net8.0-windows\4.vbproj.CoreCompileInputs.cache
+C:\Users\kate\source\repos\4\4\bin\Debug\net8.0-windows\4.exe
+C:\Users\kate\source\repos\4\4\bin\Debug\net8.0-windows\4.deps.json
+C:\Users\kate\source\repos\4\4\bin\Debug\net8.0-windows\4.runtimeconfig.json
+C:\Users\kate\source\repos\4\4\bin\Debug\net8.0-windows\4.dll
+C:\Users\kate\source\repos\4\4\bin\Debug\net8.0-windows\4.pdb
+C:\Users\kate\source\repos\4\4\obj\Debug\net8.0-windows\4.dll
+C:\Users\kate\source\repos\4\4\obj\Debug\net8.0-windows\refint\4.dll
+C:\Users\kate\source\repos\4\4\obj\Debug\net8.0-windows\4.pdb
+C:\Users\kate\source\repos\4\4\obj\Debug\net8.0-windows\4.genruntimeconfig.cache
+C:\Users\kate\source\repos\4\4\obj\Debug\net8.0-windows\ref\4.dll

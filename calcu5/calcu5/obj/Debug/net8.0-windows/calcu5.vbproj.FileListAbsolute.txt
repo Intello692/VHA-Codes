@@ -1,0 +1,16 @@
+C:\Users\kate\source\repos\calcu5\calcu5\obj\Debug\net8.0-windows\calcu5.Form1.resources
+C:\Users\kate\source\repos\calcu5\calcu5\obj\Debug\net8.0-windows\calcu5.vbproj.GenerateResource.cache
+C:\Users\kate\source\repos\calcu5\calcu5\obj\Debug\net8.0-windows\calcu5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kate\source\repos\calcu5\calcu5\obj\Debug\net8.0-windows\calcu5.AssemblyInfoInputs.cache
+C:\Users\kate\source\repos\calcu5\calcu5\obj\Debug\net8.0-windows\calcu5.AssemblyInfo.vb
+C:\Users\kate\source\repos\calcu5\calcu5\obj\Debug\net8.0-windows\calcu5.vbproj.CoreCompileInputs.cache
+C:\Users\kate\source\repos\calcu5\calcu5\bin\Debug\net8.0-windows\calcu5.exe
+C:\Users\kate\source\repos\calcu5\calcu5\bin\Debug\net8.0-windows\calcu5.deps.json
+C:\Users\kate\source\repos\calcu5\calcu5\bin\Debug\net8.0-windows\calcu5.runtimeconfig.json
+C:\Users\kate\source\repos\calcu5\calcu5\bin\Debug\net8.0-windows\calcu5.dll
+C:\Users\kate\source\repos\calcu5\calcu5\bin\Debug\net8.0-windows\calcu5.pdb
+C:\Users\kate\source\repos\calcu5\calcu5\obj\Debug\net8.0-windows\calcu5.dll
+C:\Users\kate\source\repos\calcu5\calcu5\obj\Debug\net8.0-windows\refint\calcu5.dll
+C:\Users\kate\source\repos\calcu5\calcu5\obj\Debug\net8.0-windows\calcu5.pdb
+C:\Users\kate\source\repos\calcu5\calcu5\obj\Debug\net8.0-windows\calcu5.genruntimeconfig.cache
+C:\Users\kate\source\repos\calcu5\calcu5\obj\Debug\net8.0-windows\ref\calcu5.dll

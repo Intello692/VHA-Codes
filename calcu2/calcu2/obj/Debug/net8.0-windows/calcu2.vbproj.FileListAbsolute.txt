@@ -1,0 +1,16 @@
+C:\Users\kate\source\repos\calcu2\calcu2\bin\Debug\net8.0-windows\calcu2.exe
+C:\Users\kate\source\repos\calcu2\calcu2\bin\Debug\net8.0-windows\calcu2.deps.json
+C:\Users\kate\source\repos\calcu2\calcu2\bin\Debug\net8.0-windows\calcu2.runtimeconfig.json
+C:\Users\kate\source\repos\calcu2\calcu2\bin\Debug\net8.0-windows\calcu2.dll
+C:\Users\kate\source\repos\calcu2\calcu2\bin\Debug\net8.0-windows\calcu2.pdb
+C:\Users\kate\source\repos\calcu2\calcu2\obj\Debug\net8.0-windows\calcu2.Form1.resources
+C:\Users\kate\source\repos\calcu2\calcu2\obj\Debug\net8.0-windows\calcu2.vbproj.GenerateResource.cache
+C:\Users\kate\source\repos\calcu2\calcu2\obj\Debug\net8.0-windows\calcu2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kate\source\repos\calcu2\calcu2\obj\Debug\net8.0-windows\calcu2.AssemblyInfoInputs.cache
+C:\Users\kate\source\repos\calcu2\calcu2\obj\Debug\net8.0-windows\calcu2.AssemblyInfo.vb
+C:\Users\kate\source\repos\calcu2\calcu2\obj\Debug\net8.0-windows\calcu2.vbproj.CoreCompileInputs.cache
+C:\Users\kate\source\repos\calcu2\calcu2\obj\Debug\net8.0-windows\calcu2.dll
+C:\Users\kate\source\repos\calcu2\calcu2\obj\Debug\net8.0-windows\refint\calcu2.dll
+C:\Users\kate\source\repos\calcu2\calcu2\obj\Debug\net8.0-windows\calcu2.pdb
+C:\Users\kate\source\repos\calcu2\calcu2\obj\Debug\net8.0-windows\calcu2.genruntimeconfig.cache
+C:\Users\kate\source\repos\calcu2\calcu2\obj\Debug\net8.0-windows\ref\calcu2.dll

@@ -1,0 +1,16 @@
+C:\Users\kate\source\repos\calcu7\calcu7\bin\Debug\net8.0-windows\calcu7.exe
+C:\Users\kate\source\repos\calcu7\calcu7\bin\Debug\net8.0-windows\calcu7.deps.json
+C:\Users\kate\source\repos\calcu7\calcu7\bin\Debug\net8.0-windows\calcu7.runtimeconfig.json
+C:\Users\kate\source\repos\calcu7\calcu7\bin\Debug\net8.0-windows\calcu7.dll
+C:\Users\kate\source\repos\calcu7\calcu7\bin\Debug\net8.0-windows\calcu7.pdb
+C:\Users\kate\source\repos\calcu7\calcu7\obj\Debug\net8.0-windows\calcu7.Form1.resources
+C:\Users\kate\source\repos\calcu7\calcu7\obj\Debug\net8.0-windows\calcu7.vbproj.GenerateResource.cache
+C:\Users\kate\source\repos\calcu7\calcu7\obj\Debug\net8.0-windows\calcu7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kate\source\repos\calcu7\calcu7\obj\Debug\net8.0-windows\calcu7.AssemblyInfoInputs.cache
+C:\Users\kate\source\repos\calcu7\calcu7\obj\Debug\net8.0-windows\calcu7.AssemblyInfo.vb
+C:\Users\kate\source\repos\calcu7\calcu7\obj\Debug\net8.0-windows\calcu7.vbproj.CoreCompileInputs.cache
+C:\Users\kate\source\repos\calcu7\calcu7\obj\Debug\net8.0-windows\calcu7.dll
+C:\Users\kate\source\repos\calcu7\calcu7\obj\Debug\net8.0-windows\refint\calcu7.dll
+C:\Users\kate\source\repos\calcu7\calcu7\obj\Debug\net8.0-windows\calcu7.pdb
+C:\Users\kate\source\repos\calcu7\calcu7\obj\Debug\net8.0-windows\calcu7.genruntimeconfig.cache
+C:\Users\kate\source\repos\calcu7\calcu7\obj\Debug\net8.0-windows\ref\calcu7.dll

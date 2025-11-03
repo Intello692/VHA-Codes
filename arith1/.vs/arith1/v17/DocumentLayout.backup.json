@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kate\\source\\repos\\arith1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{285FDA3E-A711-42DB-A94D-CDEF1C60ABF1}|arith1\\arith1.vbproj|c:\\users\\kate\\source\\repos\\arith1\\arith1\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{285FDA3E-A711-42DB-A94D-CDEF1C60ABF1}|arith1\\arith1.vbproj|solutionrelative:arith1\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{285FDA3E-A711-42DB-A94D-CDEF1C60ABF1}|arith1\\arith1.vbproj|c:\\users\\kate\\source\\repos\\arith1\\arith1\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{285FDA3E-A711-42DB-A94D-CDEF1C60ABF1}|arith1\\arith1.vbproj|solutionrelative:arith1\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\kate\\source\\repos\\arith1\\arith1\\Form1.vb",
+              "RelativeDocumentMoniker": "arith1\\Form1.vb",
+              "ToolTip": "C:\\Users\\kate\\source\\repos\\arith1\\arith1\\Form1.vb*",
+              "RelativeToolTip": "arith1\\Form1.vb*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-02-10T09:26:05.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\kate\\source\\repos\\arith1\\arith1\\Form1.vb",
+              "RelativeDocumentMoniker": "arith1\\Form1.vb",
+              "ToolTip": "C:\\Users\\kate\\source\\repos\\arith1\\arith1\\Form1.vb [Design]*",
+              "RelativeToolTip": "arith1\\Form1.vb [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-02-10T08:13:24.731Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

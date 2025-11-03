@@ -1,0 +1,6 @@
+C:\Users\kate\source\repos\quiz na di ko alam\quiz na di ko alam\obj\Debug\net8.0-windows\quiz_na_di_ko_alam.Form1.resources
+C:\Users\kate\source\repos\quiz na di ko alam\quiz na di ko alam\obj\Debug\net8.0-windows\quiz na di ko alam.vbproj.GenerateResource.cache
+C:\Users\kate\source\repos\quiz na di ko alam\quiz na di ko alam\obj\Debug\net8.0-windows\quiz na di ko alam.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kate\source\repos\quiz na di ko alam\quiz na di ko alam\obj\Debug\net8.0-windows\quiz na di ko alam.AssemblyInfoInputs.cache
+C:\Users\kate\source\repos\quiz na di ko alam\quiz na di ko alam\obj\Debug\net8.0-windows\quiz na di ko alam.AssemblyInfo.vb
+C:\Users\kate\source\repos\quiz na di ko alam\quiz na di ko alam\obj\Debug\net8.0-windows\quiz na di ko alam.vbproj.CoreCompileInputs.cache

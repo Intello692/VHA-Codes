@@ -1,0 +1,16 @@
+C:\Users\kate\source\repos\calcu3\calcu3\bin\Debug\net8.0-windows\calcu3.exe
+C:\Users\kate\source\repos\calcu3\calcu3\bin\Debug\net8.0-windows\calcu3.deps.json
+C:\Users\kate\source\repos\calcu3\calcu3\bin\Debug\net8.0-windows\calcu3.runtimeconfig.json
+C:\Users\kate\source\repos\calcu3\calcu3\bin\Debug\net8.0-windows\calcu3.dll
+C:\Users\kate\source\repos\calcu3\calcu3\bin\Debug\net8.0-windows\calcu3.pdb
+C:\Users\kate\source\repos\calcu3\calcu3\obj\Debug\net8.0-windows\calcu3.Form1.resources
+C:\Users\kate\source\repos\calcu3\calcu3\obj\Debug\net8.0-windows\calcu3.vbproj.GenerateResource.cache
+C:\Users\kate\source\repos\calcu3\calcu3\obj\Debug\net8.0-windows\calcu3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kate\source\repos\calcu3\calcu3\obj\Debug\net8.0-windows\calcu3.AssemblyInfoInputs.cache
+C:\Users\kate\source\repos\calcu3\calcu3\obj\Debug\net8.0-windows\calcu3.AssemblyInfo.vb
+C:\Users\kate\source\repos\calcu3\calcu3\obj\Debug\net8.0-windows\calcu3.vbproj.CoreCompileInputs.cache
+C:\Users\kate\source\repos\calcu3\calcu3\obj\Debug\net8.0-windows\calcu3.dll
+C:\Users\kate\source\repos\calcu3\calcu3\obj\Debug\net8.0-windows\refint\calcu3.dll
+C:\Users\kate\source\repos\calcu3\calcu3\obj\Debug\net8.0-windows\calcu3.pdb
+C:\Users\kate\source\repos\calcu3\calcu3\obj\Debug\net8.0-windows\calcu3.genruntimeconfig.cache
+C:\Users\kate\source\repos\calcu3\calcu3\obj\Debug\net8.0-windows\ref\calcu3.dll

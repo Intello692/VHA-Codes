@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kate\\source\\repos\\quiz na di ko alam\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D1C19933-0728-4239-84CD-1728230A79A2}|quiz na di ko alam\\quiz na di ko alam.vbproj|c:\\users\\kate\\source\\repos\\quiz na di ko alam\\quiz na di ko alam\\form1.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{D1C19933-0728-4239-84CD-1728230A79A2}|quiz na di ko alam\\quiz na di ko alam.vbproj|solutionrelative:quiz na di ko alam\\form1.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1C19933-0728-4239-84CD-1728230A79A2}|quiz na di ko alam\\quiz na di ko alam.vbproj|c:\\users\\kate\\source\\repos\\quiz na di ko alam\\quiz na di ko alam\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{D1C19933-0728-4239-84CD-1728230A79A2}|quiz na di ko alam\\quiz na di ko alam.vbproj|solutionrelative:quiz na di ko alam\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1C19933-0728-4239-84CD-1728230A79A2}|quiz na di ko alam\\quiz na di ko alam.vbproj|c:\\users\\kate\\source\\repos\\quiz na di ko alam\\quiz na di ko alam\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{D1C19933-0728-4239-84CD-1728230A79A2}|quiz na di ko alam\\quiz na di ko alam.vbproj|solutionrelative:quiz na di ko alam\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\kate\\source\\repos\\quiz na di ko alam\\quiz na di ko alam\\Form1.Designer.vb",
+              "RelativeDocumentMoniker": "quiz na di ko alam\\Form1.Designer.vb",
+              "ToolTip": "C:\\Users\\kate\\source\\repos\\quiz na di ko alam\\quiz na di ko alam\\Form1.Designer.vb",
+              "RelativeToolTip": "quiz na di ko alam\\Form1.Designer.vb",
+              "ViewState": "AgIAABoAAAAAAAAAAAAkwCIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-02-12T10:49:23.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\kate\\source\\repos\\quiz na di ko alam\\quiz na di ko alam\\Form1.vb",
+              "RelativeDocumentMoniker": "quiz na di ko alam\\Form1.vb",
+              "ToolTip": "C:\\Users\\kate\\source\\repos\\quiz na di ko alam\\quiz na di ko alam\\Form1.vb",
+              "RelativeToolTip": "quiz na di ko alam\\Form1.vb",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAowBMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-02-12T10:39:55.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\kate\\source\\repos\\quiz na di ko alam\\quiz na di ko alam\\Form1.vb",
+              "RelativeDocumentMoniker": "quiz na di ko alam\\Form1.vb",
+              "ToolTip": "C:\\Users\\kate\\source\\repos\\quiz na di ko alam\\quiz na di ko alam\\Form1.vb [Design]",
+              "RelativeToolTip": "quiz na di ko alam\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-02-12T10:31:51.568Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

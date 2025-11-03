@@ -1,0 +1,16 @@
+C:\Users\kate\source\repos\calcu4\calcu4\bin\Debug\net8.0-windows\calcu4.exe
+C:\Users\kate\source\repos\calcu4\calcu4\bin\Debug\net8.0-windows\calcu4.deps.json
+C:\Users\kate\source\repos\calcu4\calcu4\bin\Debug\net8.0-windows\calcu4.runtimeconfig.json
+C:\Users\kate\source\repos\calcu4\calcu4\bin\Debug\net8.0-windows\calcu4.dll
+C:\Users\kate\source\repos\calcu4\calcu4\bin\Debug\net8.0-windows\calcu4.pdb
+C:\Users\kate\source\repos\calcu4\calcu4\obj\Debug\net8.0-windows\calcu4.Form1.resources
+C:\Users\kate\source\repos\calcu4\calcu4\obj\Debug\net8.0-windows\calcu4.vbproj.GenerateResource.cache
+C:\Users\kate\source\repos\calcu4\calcu4\obj\Debug\net8.0-windows\calcu4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kate\source\repos\calcu4\calcu4\obj\Debug\net8.0-windows\calcu4.AssemblyInfoInputs.cache
+C:\Users\kate\source\repos\calcu4\calcu4\obj\Debug\net8.0-windows\calcu4.AssemblyInfo.vb
+C:\Users\kate\source\repos\calcu4\calcu4\obj\Debug\net8.0-windows\calcu4.vbproj.CoreCompileInputs.cache
+C:\Users\kate\source\repos\calcu4\calcu4\obj\Debug\net8.0-windows\calcu4.dll
+C:\Users\kate\source\repos\calcu4\calcu4\obj\Debug\net8.0-windows\refint\calcu4.dll
+C:\Users\kate\source\repos\calcu4\calcu4\obj\Debug\net8.0-windows\calcu4.pdb
+C:\Users\kate\source\repos\calcu4\calcu4\obj\Debug\net8.0-windows\calcu4.genruntimeconfig.cache
+C:\Users\kate\source\repos\calcu4\calcu4\obj\Debug\net8.0-windows\ref\calcu4.dll

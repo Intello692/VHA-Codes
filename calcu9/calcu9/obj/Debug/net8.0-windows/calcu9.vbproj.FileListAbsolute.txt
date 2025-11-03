@@ -1,0 +1,16 @@
+C:\Users\kate\source\repos\calcu9\calcu9\bin\Debug\net8.0-windows\calcu9.exe
+C:\Users\kate\source\repos\calcu9\calcu9\bin\Debug\net8.0-windows\calcu9.deps.json
+C:\Users\kate\source\repos\calcu9\calcu9\bin\Debug\net8.0-windows\calcu9.runtimeconfig.json
+C:\Users\kate\source\repos\calcu9\calcu9\bin\Debug\net8.0-windows\calcu9.dll
+C:\Users\kate\source\repos\calcu9\calcu9\bin\Debug\net8.0-windows\calcu9.pdb
+C:\Users\kate\source\repos\calcu9\calcu9\obj\Debug\net8.0-windows\calcu9.Form1.resources
+C:\Users\kate\source\repos\calcu9\calcu9\obj\Debug\net8.0-windows\calcu9.vbproj.GenerateResource.cache
+C:\Users\kate\source\repos\calcu9\calcu9\obj\Debug\net8.0-windows\calcu9.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kate\source\repos\calcu9\calcu9\obj\Debug\net8.0-windows\calcu9.AssemblyInfoInputs.cache
+C:\Users\kate\source\repos\calcu9\calcu9\obj\Debug\net8.0-windows\calcu9.AssemblyInfo.vb
+C:\Users\kate\source\repos\calcu9\calcu9\obj\Debug\net8.0-windows\calcu9.vbproj.CoreCompileInputs.cache
+C:\Users\kate\source\repos\calcu9\calcu9\obj\Debug\net8.0-windows\calcu9.dll
+C:\Users\kate\source\repos\calcu9\calcu9\obj\Debug\net8.0-windows\refint\calcu9.dll
+C:\Users\kate\source\repos\calcu9\calcu9\obj\Debug\net8.0-windows\calcu9.pdb
+C:\Users\kate\source\repos\calcu9\calcu9\obj\Debug\net8.0-windows\calcu9.genruntimeconfig.cache
+C:\Users\kate\source\repos\calcu9\calcu9\obj\Debug\net8.0-windows\ref\calcu9.dll

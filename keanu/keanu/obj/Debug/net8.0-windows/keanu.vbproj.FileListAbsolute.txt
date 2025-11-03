@@ -1,0 +1,16 @@
+C:\Users\kate\source\repos\keanu\keanu\bin\Debug\net8.0-windows\keanu.exe
+C:\Users\kate\source\repos\keanu\keanu\bin\Debug\net8.0-windows\keanu.deps.json
+C:\Users\kate\source\repos\keanu\keanu\bin\Debug\net8.0-windows\keanu.runtimeconfig.json
+C:\Users\kate\source\repos\keanu\keanu\bin\Debug\net8.0-windows\keanu.dll
+C:\Users\kate\source\repos\keanu\keanu\bin\Debug\net8.0-windows\keanu.pdb
+C:\Users\kate\source\repos\keanu\keanu\obj\Debug\net8.0-windows\keanu.Form1.resources
+C:\Users\kate\source\repos\keanu\keanu\obj\Debug\net8.0-windows\keanu.vbproj.GenerateResource.cache
+C:\Users\kate\source\repos\keanu\keanu\obj\Debug\net8.0-windows\keanu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kate\source\repos\keanu\keanu\obj\Debug\net8.0-windows\keanu.AssemblyInfoInputs.cache
+C:\Users\kate\source\repos\keanu\keanu\obj\Debug\net8.0-windows\keanu.AssemblyInfo.vb
+C:\Users\kate\source\repos\keanu\keanu\obj\Debug\net8.0-windows\keanu.vbproj.CoreCompileInputs.cache
+C:\Users\kate\source\repos\keanu\keanu\obj\Debug\net8.0-windows\keanu.dll
+C:\Users\kate\source\repos\keanu\keanu\obj\Debug\net8.0-windows\refint\keanu.dll
+C:\Users\kate\source\repos\keanu\keanu\obj\Debug\net8.0-windows\keanu.pdb
+C:\Users\kate\source\repos\keanu\keanu\obj\Debug\net8.0-windows\keanu.genruntimeconfig.cache
+C:\Users\kate\source\repos\keanu\keanu\obj\Debug\net8.0-windows\ref\keanu.dll
